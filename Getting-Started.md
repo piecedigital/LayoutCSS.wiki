@@ -1,4 +1,4 @@
-#Understanding Semantics
+#Getting Started
 
 LayoutCSS makes it easy to know what you're using and what it's doing. Almost every class is similar to their corresponding CSS property. This method of semantics aims to eliminate the trouble of having to recall what a chosen class does because its role is so explicit.
 
