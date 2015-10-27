@@ -6,6 +6,7 @@
 * **.x-marg-x_x**
 
 > Sets a given element's left and right margin to x.x * 16px
+
 > Goes up to 10.0
 
 ######Usage
@@ -17,6 +18,7 @@
 * **.y-marg-x_x**
 
 > Sets a given element's top and bottom margin to x.x * 16px
+
 > Goes up to 10.0
 
 ######Usage
@@ -28,6 +30,7 @@
 * **.top-marg-x_x**
 
 > Sets a given element's top margin to x.x * 16px
+
 > Goes up to 5.0
 
 ######Usage
@@ -39,6 +42,7 @@
 * **.right-marg-x_x**
 
 > Sets a given element's right margin to x.x * 16px
+
 > Goes up to 5.0
 
 ######Usage
@@ -50,6 +54,7 @@
 * **.bottom-marg-x_x**
 
 > Sets a given element's bottom margin to x.x * 16px
+
 > Goes up to 5.0
 
 ######Usage
@@ -61,6 +66,7 @@
 * **.left-marg-x_x**
 
 > Sets a given element's left margin to x.x * 16px
+
 > Goes up to 5.0
 
 ######Usage
