@@ -3,7 +3,7 @@
 ##Available styles
 
 
-* **.img-contain*
+* **.img-contain**
 
 > Fits a contained image to be limited in width and height to the element with this class.
 
@@ -13,7 +13,7 @@
 ```
 
 
-* **.img-cover*
+* **.img-cover**
 
 > Fits a contained image to be limited in width to the element with this class.
 
@@ -23,7 +23,7 @@
 ```
 
 
-* **.left-justify, .center-justify, .right-justify*
+* **.left-justify, .center-justify, .right-justify**
 
 > Aligns text and certain elements to the specified position
 
