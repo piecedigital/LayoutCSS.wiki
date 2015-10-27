@@ -2,6 +2,7 @@
 
 ##Available styles
 
+
 * **.img-contain*
 
 > Fits a contained image to be limited in width and height to the element with this class.
@@ -10,6 +11,7 @@
 ``` html
 <div class="img-contain"><img ... /></div>
 ```
+
 
 * **.img-cover*
 
@@ -20,6 +22,7 @@
 <div class="img-cover">...</div>
 ```
 
+
 * **.left-justify, .center-justify, .right-justify*
 
 > Aligns text and certain elements to the specified position
@@ -28,6 +31,7 @@
 ``` html
 <div class="left-justify">...</div>
 ```
+
 
 * **.align-top, .align-middle, .align-bottom**
 
@@ -38,6 +42,7 @@
 <div class="left-justify">...</div>
 ```
 
+
 * **.bold**
 
 > Sets the font weight of the contained text to bold
@@ -46,6 +51,7 @@
 ``` html
 <div class="bold">...</div>
 ```
+
 
 * **.block**
 
@@ -56,6 +62,7 @@
 <div class="block">...</div>
 ```
 
+
 * **.block-force**
 
 > Forces a given element's display to block
@@ -64,6 +71,7 @@
 ``` html
 <div class="block-force">...</div>
 ```
+
 
 * **.inline-block**
 
@@ -74,6 +82,7 @@
 <div class="inline-block">...</div>
 ```
 
+
 * **.inline-block-force**
 
 > Forces a given element's display to inline-block
@@ -82,6 +91,7 @@
 ``` html
 <div class="inline-block-force">...</div>
 ```
+
 
 * **.hidden**
 
@@ -92,6 +102,7 @@
 <div class="hidden">...</div>
 ```
 
+
 * **.hidden-force**
 
 > Forces a given element's display to none;
@@ -100,6 +111,7 @@
 ``` html
 <div class="hidden-force">...</div>
 ```
+
 
 * **.invisible**
 
@@ -110,6 +122,7 @@
 <div class="invisible">...</div>
 ```
 
+
 * **.invisible-force**
 
 > Forces a given element's visibility to hidden
@@ -118,6 +131,7 @@
 ``` html
 <div class="invisible-force">...</div>
 ```
+
 
 * **.unset**
 
@@ -128,6 +142,7 @@
 <div class="unset">...</div>
 ```
 
+
 * **.unset-force**
 
 > Forces a given element's padding and margin to 0
@@ -136,6 +151,7 @@
 ``` html
 <div class="unset-force">...</div>
 ```
+
 
 * **.fillout**
 
@@ -146,6 +162,7 @@
 <div class="fillout">...</div>
 ```
 
+
 * **.full-width**
 
 > Sets a given element's width to 100% of their parent element width
@@ -154,6 +171,7 @@
 ``` html
 <div class="full-width">...</div>
 ```
+
 
 * **.full-height**
 
@@ -164,6 +182,7 @@
 <div class="">...</div>
 ```
 
+
 * **.underline**
 
 > Sets a given element's text content with the text decoration of underline
@@ -172,6 +191,7 @@
 ``` html
 <div class="underline">...</div>
 ```
+
 
 * **.no-underline**
 
@@ -182,6 +202,7 @@
 <div class="no-underline">...</div>
 ```
 
+
 * **.no-list-style**
 
 > Sets a given list item or list item elements contained to have no list style
@@ -191,6 +212,7 @@
 <div class="no-list-style">...</div>
 ```
 
+
 * **.border-box**
 
 > Sets a given element and it's content's box sizing to border box
@@ -199,6 +221,7 @@
 ``` html
 <div class="border-box">...</div>
 ```
+
 
 * **.clear-whitespace (depreciated)**
 
@@ -226,6 +249,7 @@
 ```
 > See [CSS Tricks](https://css-tricks.com/fighting-the-space-between-inline-block-elements/) for more tricks to clearing/avoiding whitespace
 
+
 * **.fixed-nav**
 
 > Sets a given element as a nav bar fixed to the top of the view
@@ -234,6 +258,7 @@
 ``` html
 <nav class="fixed-nav">...</nav>
 ```
+
 
 * **.fixed-footer**
 
@@ -244,6 +269,7 @@
 <nav class="fixed-footer">...</nav>
 ```
 
+
 * **.z-index-x**
 
 > Sets a given element's z-index to x
@@ -252,6 +278,7 @@
 ``` html
 <nav class="z-index-0">...</nav>
 ```
+
 
 * **.overflow-hidden**
 
@@ -262,6 +289,7 @@
 <nav class="overflow-hidden">...</nav>
 ```
 
+
 * **.overflow-x-hidden**
 
 > Sets a given element's overflow to hidden on the x axis
@@ -270,6 +298,7 @@
 ``` html
 <nav class="overflow-hidden-x">...</nav>
 ```
+
 
 * **.overflow-y-hidden**
 
@@ -280,6 +309,7 @@
 <nav class="overflow-hidden-y">...</nav>
 ```
 
+
 * **.overflow-auto**
 
 > Sets a given element's overflow to auto
@@ -288,6 +318,7 @@
 ``` html
 <nav class="overflow-auto">...</nav>
 ```
+
 
 * **.overflow-x-auto**
 
@@ -298,6 +329,7 @@
 <nav class="overflow-auto-x">...</nav>
 ```
 
+
 * **.overflow-y-auto**
 
 > Sets a given element's overflow to auto on the y axis
@@ -306,6 +338,7 @@
 ``` html
 <nav class="overflow-auto-y">...</nav>
 ```
+
 
 * **.overflow-scroll**
 
@@ -316,6 +349,7 @@
 <nav class="overflow-scroll">...</nav>
 ```
 
+
 * **.overflow-x-scroll**
 
 > Sets a given element's overflow to scroll on the x axis
@@ -324,6 +358,7 @@
 ``` html
 <nav class="overflow-scroll-x">...</nav>
 ```
+
 
 * **.overflow-y-scroll**
 
