@@ -266,7 +266,7 @@
 
 ######Usage
 ``` html
-<nav class="fixed-footer">...</nav>
+<footer class="fixed-footer">...</footer>
 ```
 
 
@@ -276,7 +276,7 @@
 
 ######Usage
 ``` html
-<nav class="z-index-0">...</nav>
+<div class="z-index-0">...</div>
 ```
 
 
@@ -286,7 +286,7 @@
 
 ######Usage
 ``` html
-<nav class="overflow-hidden">...</nav>
+<div class="overflow-hidden">...</div>
 ```
 
 
@@ -296,7 +296,7 @@
 
 ######Usage
 ``` html
-<nav class="overflow-hidden-x">...</nav>
+<div class="overflow-hidden-x">...</div>
 ```
 
 
@@ -306,7 +306,7 @@
 
 ######Usage
 ``` html
-<nav class="overflow-hidden-y">...</nav>
+<div class="overflow-hidden-y">...</div>
 ```
 
 
@@ -316,7 +316,7 @@
 
 ######Usage
 ``` html
-<nav class="overflow-auto">...</nav>
+<div class="overflow-auto">...</div>
 ```
 
 
@@ -326,7 +326,7 @@
 
 ######Usage
 ``` html
-<nav class="overflow-auto-x">...</nav>
+<div class="overflow-auto-x">...</div>
 ```
 
 
@@ -336,7 +336,7 @@
 
 ######Usage
 ``` html
-<nav class="overflow-auto-y">...</nav>
+<div class="overflow-auto-y">...</div>
 ```
 
 
@@ -346,7 +346,7 @@
 
 ######Usage
 ``` html
-<nav class="overflow-scroll">...</nav>
+<div class="overflow-scroll">...</div>
 ```
 
 
@@ -356,7 +356,7 @@
 
 ######Usage
 ``` html
-<nav class="overflow-scroll-x">...</nav>
+<div class="overflow-scroll-x">...</div>
 ```
 
 
@@ -366,5 +366,5 @@
 
 ######Usage
 ``` html
-<nav class="overflow-scroll-y">...</nav>
+<div class="overflow-scroll-y">...</div>
 ```
