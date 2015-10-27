@@ -1,4 +1,4 @@
-border-box.md#Options
+#Border Box
 
 ##Available styles
 
