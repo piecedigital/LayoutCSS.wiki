@@ -2,7 +2,7 @@
 
 LayoutCSS makes it easy to know what you're using and what it's doing. Almost every class is similar to their corresponding CSS property. This method of semantics aims to eliminate the trouble of having to recall what a chosen class does because its role is so explicit.
 
-The main unique thing about LayoutCSS that you should know is how number values work. Pretty much, numbers in the classes are represented like float values, but instead of a period (because you can't do that with CSS) it's an underscore. The resulting value from the this type of class is equal to `float * 16`.
+The main unique thing about LayoutCSS that you should know is how number values work. Pretty much, numbers in the classes are represented like float values, but instead of a decimal(because you can't do that with CSS) it's an underscore. The resulting value from the this type of class is equal to `float * 16`.
 
 For example:
 
@@ -32,7 +32,7 @@ ___
 
 #Modularity
 
-LayoutCSS is written in Sass(SCSS) and is broken up into several separate modules. You can `@import` these modules as needed. The default `style.scss` file that comes with LayoutCSS has every module included by default, and some predefined media queries (created from the LayoutCSS `_mixins.scss` module ;) ), so you may want to look through the file to see what you need and don't need. It's also layed out in a way that I like to write my Sass but feel free to switch things up, or start from scratch!
+LayoutCSS is written in Sass(SCSS) and is broken up into several separate modules. You can `@import` these modules as needed. The default `style.scss` file that comes with LayoutCSS has every module included by default, and some predefined media queries (created from the LayoutCSS `_mixins.scss` module ;) ), so you may want to look through the file to see what you need and don't need. It's also laid out in a way that I like to write my Sass but feel free to switch things up, or start from scratch!
 ___
 #Dependencies
 
