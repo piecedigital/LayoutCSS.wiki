@@ -1,6 +1,9 @@
 #Buttons (DEPENDENT)
 
-##Dependencies - "_x-padding.scss", "_y-padding.scss", and "_border-radius.scss"
+##Dependencies
+* _x-padding.scss
+* _y-padding.scss
+* _border-radius.scss
 
 ##Available styles
 
