@@ -1,5 +1,9 @@
 #Options
 
+##Modules
+
+* _options.scss
+
 ##Available styles
 
 
@@ -20,6 +24,16 @@
 ######Usage
 ``` html
 <div class="img-cover">...</div>
+```
+
+
+* **.margin-center**
+
+> Centers an element if it's display is block
+
+######Usage
+``` html
+<div class="margin-center">...</div>
 ```
 
 
@@ -267,6 +281,16 @@
 ######Usage
 ``` html
 <footer class="fixed-footer">...</footer>
+```
+
+
+* **.opacity-0_x**
+
+> Sets a given element with an opacity of x.x
+
+######Usage
+``` html
+<footer class="opacity-0_5">...</footer>
 ```
 
 
