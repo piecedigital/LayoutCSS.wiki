@@ -9,7 +9,7 @@
 
 * **.page-wrap**
 
-> Sets an element to a standard maximum width and centers it
+> Sets an element to a standard maximum width for a page view, and centers it
 
 ######Usage
 ``` html
