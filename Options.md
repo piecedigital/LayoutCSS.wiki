@@ -7,6 +7,16 @@
 ##Available styles
 
 
+* **.page-wrap**
+
+> Sets an element to a standard maximum width and centers it
+
+######Usage
+``` html
+<div class="page-wrap"><img ... /></div>
+```
+
+
 * **.img-contain**
 
 > Fits a contained image to be limited in width and height to the element with this class.
