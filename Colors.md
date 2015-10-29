@@ -7,7 +7,6 @@
 * _colors-set3.scss
 * _colors-set4.scss
 * _colors-set5.scss
-
 * _background-colors-set1.scss
 * _background-colors-set2.scss
 * _background-colors-set3.scss
