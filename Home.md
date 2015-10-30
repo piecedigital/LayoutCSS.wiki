@@ -14,8 +14,12 @@ ___
 
 ##How do I use it?
 
-Check out the [Getting Started](https://github.com/piecedigital/layoutcss/wiki/getting-started) guide in the Wiki(WIP).
+Check out the [Getting Started](https://github.com/piecedigital/layoutcss/wiki/getting-started) guide in the Wiki.
 ___
+
+LayoutCSS is still a work in progress so be sure to star it, share it, and stay tuned!
+___
+
 #Directory
 
 * [Options](https://github.com/piecedigital/layoutcss/wiki/options)
@@ -29,6 +33,8 @@ ___
 * [Widths and Heights](https://github.com/piecedigital/layoutcss/wiki/widths-and-heights)
 * [Mixins](https://github.com/piecedigital/layoutcss/wiki/mixins)
 * [Positions](https://github.com/piecedigital/layoutcss/wiki/positions)
+* [Colors](https://github.com/piecedigital/layoutcss/wiki/colors)
+* [Arrows](https://github.com/piecedigital/layoutcss/wiki/arrows)
 
 ___
 
